@@ -1,2 +1,4 @@
-# ai-got-you-keyboard
-AI Got You Keyboard - Controller + AI keyboard + live voice + clipboard vault. Aye, I got you.
+# AI Got You Keyboard
+"Aye, I got you." Controller + AI keyboard fused, by Jp's spec.
+Features in code: native InputMethodService keyboard (types any app), shift/numbers/backspace/enter, local clipboard vault with +folder/+file/+doc (JSON on-device, no cloud), system clipboard paste/copy, Accessibility controller (tap/swipe/scroll/type/back/home/recents/screenshot/open app/read screen), trackpad grid (drag=swipe, tap=tap), live command panel, voice-to-voice with barge-in interruption (SpeechRecognizer + TTS, speaking stops when user starts), MediaProjection screen-share foreground service.
+Setup on Razr: install APK, open app, steps 1-5 in order. Android requires Jp's taps for IME, accessibility, mic, screen-share consent. No API key required for keyboard/controller/clipboard/voice. Optional AI brain endpoint is a later layer; nothing here fakes a brain.

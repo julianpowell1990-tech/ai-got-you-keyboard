@@ -1,0 +1,10 @@
+text tools mirror: 2/2 PASS
+command parser mirror: 5/5 PASS
+tap 0.5 0.5 -> ('tap', 0.5, 0.5) -> tap=true
+tap 2 0 -> ('unknown', 'tap 2 0') -> BLOCK unknown
+type hello Admiral -> ('type', 'hello Admiral') -> type=true
+back -> ('back',) -> back=true
+home -> ('home',) -> home=true
+screenshot -> ('screenshot',) -> screenshot=true
+bogus x -> ('unknown', 'bogus x') -> BLOCK unknown
+both-ends simulation: 7/7 PASS (simulation only, not Razr proof)

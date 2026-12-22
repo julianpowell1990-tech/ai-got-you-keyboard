@@ -1,0 +1,18 @@
+pluginManagement {
+    repositories {
+        maven { url = uri('/home/hatch/workspace/android-controller-app/tools/maven-local-repo') }
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        maven { url = uri('/home/hatch/workspace/android-controller-app/tools/maven-local-repo') }
+        google()
+        mavenCentral()
+    }
+}
+include ':app'
+rootProject.name = "AIGotYouKeyboard"

@@ -1,0 +1,32 @@
+// Top-level build file
+// Dependencies are resolved from the local file:// Maven repo in
+// tools/maven-local-repo (pre-fetched with Python, because Gradle's own
+// HTTP client cannot reach the public Maven repos from this VM).
+// Run Gradle with --offline.
+buildscript {
+    ext {
+        kotlin_version = '1.9.24'
+        agp_version = '8.5.2'
+    }
+    repositories {
+        maven { url = uri('/home/hatch/workspace/android-controller-app/tools/maven-local-repo') }
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath "com.android.tools.build:gradle:$agp_version"
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+    }
+}
+
+allprojects {
+    repositories {
+        maven { url = uri('/home/hatch/workspace/android-controller-app/tools/maven-local-repo') }
+        google()
+        mavenCentral()
+    }
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}
